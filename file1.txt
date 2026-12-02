@@ -1,2 +1,0 @@
-This is a single line of text in file 1
-
